@@ -1,0 +1,14 @@
+[
+  { "name": "Next.js", "icon": "SiNextdotjs" },
+  { "name": "React.js", "icon": "FaReact" },
+  { "name": "Node.js", "icon": "FaNodeJs" },
+  { "name": "Tailwind CSS", "icon": "SiTailwindcss" },
+  { "name": "TypeScript", "icon": "SiTypescript" },
+  { "name": "JavaScript", "icon": "FaReact" },
+  { "name": "PostgreSQL", "icon": "SiPostgresql" },
+  { "name": "MySQL", "icon": "SiMysql" },
+  { "name": "MongoDB", "icon": "SiMongodb" },
+  { "name": "Prisma", "icon": "SiPrisma" },
+  { "name": "PHP", "icon": "SiPhp" },
+  { "name": "Laravel", "icon": "SiLaravel" }
+]

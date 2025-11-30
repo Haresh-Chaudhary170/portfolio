@@ -1,0 +1,260 @@
+[
+    {
+        "id": 1,
+        "title": "Appointment Booking System",
+        "role": "Full-Stack Developer",
+        "year": "2024–2025",
+        "shortDescription": "A complete beauty service booking platform with provider KYC, real-time slots, Google Calendar sync, and analytics.",
+        "longDescription": "Developed a full appointment booking system for beauty service providers. Features include user roles (Admin, Provider, Customer), KYC onboarding, service listings, live availability, Google Calendar sync, advanced location-based search, and provider analytics dashboards.",
+        "tech": [
+            "Next.js",
+            "Node.js",
+            "PostgreSQL",
+            "Google Calendar API",
+            "Tailwind CSS",
+            "Maps API"
+        ],
+        "images": [
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475503/yp1_gxfb0a.png",
+                "title": "Home Page",
+                "desc": "Overview of services and service provider listings and filtered search with location selection on map."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475504/search_n4v4d1.png",
+                "title": "Search Results",
+                "desc": "Showing search results based on service type and location with ratings and distance."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475510/yp20_p0ubvh.png",
+                "title": "Service Provider Page & service listing with add to cart",
+                "desc": "User can view service provider details, services offered, reviews, and book appointments along with opening time."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475508/yp21_scyzph.png",
+                "title": "Booking Slot Selection",
+                "desc": "User can select date and time slot based on real-time availability synced with Google Calendar."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475508/yp22_kpucvo.png",
+                "title": "Booking Confirmation",
+                "desc": "User can confirm booking with selected services, date, time slot, and payment options."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475509/yp6_zy7wjp.png",
+                "title": "Login & Signup",
+                "desc": "Google OAuth based authentication and manual signup for users to login or signup."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475508/yp7_k1wjj0.png",
+                "title": "Register as Service Provider or Customer",
+                "desc": "Users can register as service providers by submitting business details or as customers for booking services."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475506/yp10_qnr9iu.png",
+                "title": "Registering Business details.",
+                "desc": "Admin panel that lists all created events with filters."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475515/yp13_krpgzh.png",
+                "title": "Admin Dashboard - Analytics",
+                "desc": "Admin and Service Provider dashboard showing analytics like total bookings, revenue, popular services, and customer demographics."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475515/yp14_gclfpi.png",
+                "title": "Service Provider - Booking Management",
+                "desc": "Service providers can view and manage their bookings in calendar view with booking details."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475504/yp12_mf51pw.png",
+                "title": "Service Provider - Add Services",
+                "desc": "Service providers can add and manage their offered services with details like price, duration, and description."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475516/yp16_llvv11.png",
+                "title": "Service Provider - Service Listings",
+                "desc": "Service providers can view, edit, or delete their listed services."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475514/yp15_sml1bv.png",
+                "title": "Admin - Service Provider Management and Approval with KYC",
+                "desc": "Admin can view, approve, or reject service provider registrations along with KYC document verification."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475512/yp18_jespmb.png",
+                "title": "Service Provider - Booking Management",
+                "desc": "Service providers can accept or reject bookings and view customer details."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475513/yp5_btqjbd.png",
+                "title": "User Profile & Booking History",
+                "desc": "Users can view and manage their profile details and see their booking history with status."
+            }
+        ],
+        "github": "",
+        "link": "https://yopreety.khatratech.com/"
+    },
+    {
+        "id": 2,
+        "title": "Event Ticket Booking System",
+        "role": "Full-Stack Developer",
+        "year": "2024",
+        "shortDescription": "Next.js event ticket booking with QR code generation, payment integration, and ticket verification.",
+        "longDescription": "Built an event booking platform that supports ticket variations, automated PDF ticket generation, QR verification at event check-in, and Khalti payment integration. Includes admin event management and real-time ticket status checking.",
+        "tech": [
+            "Next.js",
+            "Node.js",
+            "Prisma",
+            "Khalti API",
+            "QR Code Generator"
+        ],
+        "images": [
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764417145/Screenshot_2025-11-28_at_10.05.20_PM_ummfhg.png",
+                "title": "Home Page",
+                "desc": "Overview of event listings and featured events."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764417138/Screenshot_2025-11-28_at_10.46.57_PM_cf0nrb.png",
+                "title": "All Events",
+                "desc": "Showing all upcoming events with search and filters."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764417138/Screenshot_2025-11-28_at_11.27.23_PM_njmrrk.png",
+                "title": "Ticket Booking",
+                "desc": "Booking confirmation page with ticket types and prices."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764417140/Screenshot_2025-11-28_at_10.20.04_PM_sutz63.png",
+                "title": "User Profile",
+                "desc": "User profile page with account details and booked tickets with verification steps."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764417137/Screenshot_2025-11-28_at_11.37.53_PM_nvu43c.png",
+                "title": "Booked Tickets",
+                "desc": "List of all tickets booked by the user with QR codes."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764417140/Screenshot_2025-11-28_at_10.32.18_PM_uxjao8.png",
+                "title": "Admin Dashboard(Add Event)",
+                "desc": "Admin panel to add and manage events."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764417137/Screenshot_2025-11-28_at_11.14.00_PM_rltun9.png",
+                "title": "Event Listings",
+                "desc": "Admin panel that lists all created events with filters."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764417139/Screenshot_2025-11-28_at_10.42.38_PM_hemgvl.png",
+                "title": "QR Code Verification",
+                "desc": "Admin panel to scan and verify tickets using QR codes."
+            }
+        ],
+        "github": "",
+        "link": ""
+    },
+    {
+        "id": 3,
+        "title": "Softsaro Company Website (CMS)",
+        "role": "Full-Stack Developer",
+        "year": "2023–2024",
+        "shortDescription": "Full CMS website built with Next.js and Node.js, fully manageable through admin panel.",
+        "longDescription": "Developed a responsive CMS-style company website using Next.js and Node.js. All homepage sections and content are managed via admin panel. SEO-optimized, fast-loading, and fully dynamic. These screenshots were taken from wayback machine as the site UI has changed by other developer.",
+        "tech": [
+            "Next.js",
+            "Node.js",
+            "MySQL",
+            "Tailwind CSS"
+        ],
+        "images": [
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475438/s1_cyvcnj.png",
+                "title": "Home Page",
+                "desc": "Overview of general information about the company, services, and contact details."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475440/s2_zx39mz.png",
+                "title": "Services Page",
+                "desc": "Showing all the services offered by the company."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475439/s3_gjcoz3.png",
+                "title": "Company numerics and achievements with years of experience.",
+                "desc": "Displaying company statistics like projects completed, clients served, and years of experience."
+            }
+        ],
+        "github": "",
+        "link": "https://softsaro.com/"
+    },
+    {
+        "id": 4,
+        "title": "E-Commerce Website (Single Vendor)",
+        "role": "Laravel Developer",
+        "year": "2022–2023",
+        "shortDescription": "Single vendor ecommerce system with wallet system, checkout, order tracking, and payment gateways.",
+        "longDescription": "Built a feature-rich eCommerce site with wallet recharge system, add to cart, checkout, order tracking, and secure authentication. Integrated ESewa, Khalti, IMEPay, and more. The screenshots are from wayback machine as the site is currently down for maintenance.",
+        "tech": [
+            "Laravel",
+            "PHP",
+            "MySQL",
+            "Blade"
+        ],
+        "images": [
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475336/b1_jvgbsn.png",
+                "title": "Home Page",
+                "desc": "Overview of product listings, categories, and featured products."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475337/b2_clc0pd.png",
+                "title": "Category Section",
+                "desc": "Listing of products under a specific category with filters and sorting options."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475337/b3_jg2ov2.png",
+                "title": "Featured Products",
+                "desc": "Section showcasing featured products on the homepage."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764475337/b4_aucxyt.png",
+                "title": "Product Detail Page",
+                "desc": "Detailed view of a single product with images, description, price, and add to cart option."
+            }
+        ],
+        "github": "",
+        "link": "https://buyfreshnepal.com/"
+    },
+    {
+        "id": 5,
+        "title": "Afnobazar Ecommerce Website & Flutter App",
+        "role": "Backend Developer",
+        "year": "2022",
+        "shortDescription": "Ecommerce website + mobile app with integrated payment systems (Khalti, ESewa, IMEPay).",
+        "longDescription": "Developed backend API for an ecommerce website + Flutter app. Integrated multiple payment gateways, optimized API endpoints, and ensured secure order handling.",
+        "tech": [
+            "CodeIgniter",
+            "Flutter",
+            "MySQL",
+            "PHP"
+        ],
+        "images": [
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764490067/ab1_rymsys.png",
+                "title": "Home Page",
+                "desc": "Overview of product listings, categories, and featured products."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764490307/ab3_qguubg.png",
+                "title": "Products",
+                "desc": "Listing of products under a specific category with filters and sorting options."
+            },
+            {
+                "src": "https://res.cloudinary.com/ddrnwwfvq/image/upload/v1764490063/ab2_czgecd.png",
+                "title": "Product Detail Page",
+                "desc": "Detailed view of a single product with images, description, price, and add to cart option."
+            }
+        ],
+        "github": "",
+        "link": "https://www.afnobazar.com.np/"
+    }
+]
